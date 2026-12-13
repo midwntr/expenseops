@@ -1,0 +1,22 @@
+[
+  {
+    "name": "clean_travel",
+    "text": "Uber\nUber Trip\n2026-05-12\nCategory: Travel\nSubtotal 22.00\nTax 2.50\nTotal 24.50"
+  },
+  {
+    "name": "over_limit",
+    "text": "Acme Hotel\n2026-05-13\nCategory: Travel\nSubtotal 120.00\nTax 12.00\nTotal 132.00"
+  },
+  {
+    "name": "math_mismatch",
+    "text": "Corner Cafe\n2026-05-14\nCategory: Meals\nSubtotal 40.00\nTax 4.00\nTotal 45.00"
+  },
+  {
+    "name": "missing_total",
+    "text": "City Parking\n2026-05-15\nCategory: Travel\nSubtotal 8.00\nTax 1.00"
+  },
+  {
+    "name": "no_policy_match",
+    "text": "Unknown Vendor\n2026-05-16\nCategory: Miscellaneous\nSubtotal 10.00\nTax 1.00\nTotal 11.00"
+  }
+]

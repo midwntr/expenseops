@@ -1,0 +1,53 @@
+[
+  {
+    "id": "clean-travel",
+    "text": "Uber\nUber Trip\n2026-05-12\nCategory: Travel\nSubtotal 22.00\nTax 2.50\nTotal 24.50",
+    "expected_status": "auto_approve"
+  },
+  {
+    "id": "travel-over-limit",
+    "text": "Acme Hotel\n2026-05-13\nCategory: Travel\nSubtotal 120.00\nTax 12.00\nTotal 132.00",
+    "expected_status": "needs_review"
+  },
+  {
+    "id": "math-mismatch",
+    "text": "Corner Cafe\n2026-05-14\nCategory: Meals\nSubtotal 40.00\nTax 4.00\nTotal 45.00",
+    "expected_status": "needs_review"
+  },
+  {
+    "id": "missing-total",
+    "text": "City Parking\n2026-05-15\nCategory: Travel\nSubtotal 8.00\nTax 1.00",
+    "expected_status": "needs_review"
+  },
+  {
+    "id": "unknown-policy",
+    "text": "Unknown Vendor\n2026-05-16\nCategory: Miscellaneous\nSubtotal 10.00\nTax 1.00\nTotal 11.00",
+    "expected_status": "needs_review"
+  },
+  {
+    "id": "clean-meal",
+    "text": "Corner Cafe\n2026-05-17\nCategory: Meals\nSubtotal 18.00\nTax 2.00\nTotal 20.00",
+    "expected_status": "auto_approve"
+  },
+  {
+    "id": "missing-date",
+    "text": "Blue Bottle\nCategory: Meals\nSubtotal 11.00\nTax 1.00\nTotal 12.00",
+    "expected_status": "needs_review"
+  },
+  {
+    "id": "duplicate-submission",
+    "text": "Shell\n2026-05-18\nCategory: Travel\nSubtotal 27.00\nTax 3.00\nTotal 30.00",
+    "repeat": 2,
+    "expected_status": "needs_review"
+  },
+  {
+    "id": "clean-gas",
+    "text": "Shell\n2026-05-19\nCategory: Travel\nSubtotal 27.00\nTax 3.00\nTotal 30.00",
+    "expected_status": "auto_approve"
+  },
+  {
+    "id": "clean-office-supplies",
+    "text": "Staples\n2026-05-20\nCategory: Office Supplies\nSubtotal 18.00\nTax 2.00\nTotal 20.00",
+    "expected_status": "auto_approve"
+  }
+]
